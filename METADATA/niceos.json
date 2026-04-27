@@ -1,0 +1,91 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tzdata:tzdata:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tzdata@2025b-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "61d09ea7e86cd4a5084f73de634efee603fe68582d22503d52976ca514938f5a",
+  "metadata_format": 2,
+  "package_dir": "tzdata",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tzdata.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tzdata2025b.tar.gz",
+        "gost12": "0cdcbc23b35379c238c1787da8211c0ada96ff036522bfa97a083ba1cb1f08f8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tzdata2025b.tar.gz",
+        "remote_url": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz",
+        "sha256": "11810413345fc7805017e27ea9fa4885fd74cd61b2911711ad038f5d28d71474",
+        "size": 464295,
+        "token": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz",
+        "wanted": "tzdata2025b.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2025b-1",
+    "gost12": "b3f81b189107cddb6c84dbf3a9e862c92500288428f21e059c6470b03109deaa",
+    "license": "Public Domain",
+    "name_tag": "tzdata",
+    "preprocessed_sha256": "78ffe327ff55c2cd1fab1f8a327d42e9fa3f70751ab62a1121c9478584877b9a",
+    "release": "1",
+    "sha256": "440f7dfacea2f402bf7cbe785746b62fef815425aa5100baa5aa684bd685f604",
+    "summary": "Time zone data",
+    "url": "https://www.iana.org/time-zones",
+    "version": "2025b"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "data.iana.org",
+      "www.iana.org"
+    ]
+  }
+}

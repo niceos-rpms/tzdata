@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.iana.org/time-zones"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "name": "tzdata",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tzdata"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025b-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "440f7dfacea2f402bf7cbe785746b62fef815425aa5100baa5aa684bd685f604"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "61d09ea7e86cd4a5084f73de634efee603fe68582d22503d52976ca514938f5a"
+        }
+      ],
+      "purl": "pkg:rpm/tzdata@2025b-1",
+      "type": "library",
+      "version": "2025b-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "11810413345fc7805017e27ea9fa4885fd74cd61b2911711ad038f5d28d71474"
+        }
+      ],
+      "name": "tzdata2025b.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tzdata2025b.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.iana.org/time-zones"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "name": "tzdata",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tzdata"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025b-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "440f7dfacea2f402bf7cbe785746b62fef815425aa5100baa5aa684bd685f604"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "61d09ea7e86cd4a5084f73de634efee603fe68582d22503d52976ca514938f5a"
+        }
+      ],
+      "purl": "pkg:rpm/tzdata@2025b-1",
+      "type": "library",
+      "version": "2025b-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tzdata2025b.tar.gz",
+      "gost12": "0cdcbc23b35379c238c1787da8211c0ada96ff036522bfa97a083ba1cb1f08f8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tzdata2025b.tar.gz",
+      "remote_url": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz",
+      "sha256": "11810413345fc7805017e27ea9fa4885fd74cd61b2911711ad038f5d28d71474",
+      "size": 464295,
+      "token": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz",
+      "wanted": "tzdata2025b.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "tzdata",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2025b-1",
+    "name": "tzdata",
+    "release": "1",
+    "version": "2025b"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "tzdata.spec",
+    "gost12": "b3f81b189107cddb6c84dbf3a9e862c92500288428f21e059c6470b03109deaa",
+    "preprocessed_sha256": "78ffe327ff55c2cd1fab1f8a327d42e9fa3f70751ab62a1121c9478584877b9a",
+    "sha256": "440f7dfacea2f402bf7cbe785746b62fef815425aa5100baa5aa684bd685f604"
+  }
+}
